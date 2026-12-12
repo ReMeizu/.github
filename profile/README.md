@@ -4,7 +4,7 @@ Community Android and Linux ports for Meizu phones. We maintain device trees,
 kernel sources and hardware interfaces for older MediaTek and Qualcomm boards.
 
 [Build instructions](https://github.com/ReMeizu/android_local_manifests_meizu)
- · [Firmware releases](https://github.com/nomorecoolnicknames/remeizu-releases/releases)
+ · [Firmware releases](https://github.com/ReMeizu/remeizu-releases/releases)
  · [Linux 6.18](https://github.com/ReMeizu/linux-remeizu)
 
 ## LineageOS 20 · Android 13
