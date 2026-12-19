@@ -9,10 +9,10 @@
 
 ## Find your phone
 
-Select your **model and board revision**. The first link for each phone
-opens its device tree or port. Published builds are listed separately.
+Choose your **model and board revision**. Phone links open the source tree.
+For installation packages, check the firmware links below.
 
-| SoC | Device trees and ports | Related work |
+| SoC | Phones | Sources |
 | --- | --- | --- |
 | MT6750 | [M3s](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/m3s) · [M6](https://github.com/ReMeizu/android_device_meizu_m6) · [M6T](https://github.com/ReMeizu/android_device_meizu_m6t) · [U10](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/u10) | [M6 kernel](https://github.com/ReMeizu/android_kernel_meizu_m6) |
 | MT6755 | M3 Note · [M681](https://github.com/ReMeizu/android_device_meizu_m681) · [L681](https://github.com/ReMeizu/android_device_meizu_l681) | [Shared tree](https://github.com/ReMeizu/android_device_meizu_m3note) · [Kernel](https://github.com/ReMeizu/android_kernel_meizu_mt6755) |
