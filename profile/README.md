@@ -49,3 +49,5 @@ steps to reproduce and the shortest relevant log excerpt. Remove serial
 numbers, SIM identifiers, account details and keys before posting.
 
 ReMeizu is an independent community project.
+
+[Project avatar](https://github.com/ReMeizu/.github/blob/main/profile/assets/avatar.png) · [M3 Note product render via GSMArena](https://www.gsmarena.com/meizu_m3_note-pictures-8005.php)
