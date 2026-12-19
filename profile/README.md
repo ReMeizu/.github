@@ -1,51 +1,51 @@
-# ReMeizu
+![ReMeizu · Android and Linux for Meizu phones](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/remeizu.svg)
 
-Community Android and Linux ports for Meizu phones. We maintain device trees,
-kernel sources and hardware interfaces for older MediaTek and Qualcomm boards.
+<p align="center">
+  <a href="https://github.com/ReMeizu/remeizu-releases/releases"><strong>Downloads</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ReMeizu/android_local_manifests_meizu"><strong>Build</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ReMeizu/android_device_meizu_a15#board-profiles"><strong>Families</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ReMeizu/linux-remeizu"><strong>Linux</strong></a>
+</p>
 
-[Build instructions](https://github.com/ReMeizu/android_local_manifests_meizu)
- · [Firmware releases](https://github.com/ReMeizu/remeizu-releases/releases)
- · [Linux 6.18](https://github.com/ReMeizu/linux-remeizu)
+## Find your phone
 
-## LineageOS 20 · Android 13
+Select your **model and board revision**. The first link for each phone
+opens its device tree or port. Published builds are listed separately.
 
-Start with the manifest for your exact board. Each device guide lists
-the available hardware tests and remaining gaps.
+| SoC | Device trees and ports | Related work |
+| --- | --- | --- |
+| MT6750 | [M3s](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/m3s) · [M6](https://github.com/ReMeizu/android_device_meizu_m6) · [M6T](https://github.com/ReMeizu/android_device_meizu_m6t) · [U10](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/u10) | [M6 kernel](https://github.com/ReMeizu/android_kernel_meizu_m6) |
+| MT6755 | M3 Note · [M681](https://github.com/ReMeizu/android_device_meizu_m681) · [L681](https://github.com/ReMeizu/android_device_meizu_l681) | [Shared tree](https://github.com/ReMeizu/android_device_meizu_m3note) · [Kernel](https://github.com/ReMeizu/android_kernel_meizu_mt6755) |
+| MT6753 | [M2 Note](https://github.com/ReMeizu/android_device_meizu_m2note) · [M5s](https://github.com/ReMeizu/android_device_meizu_m5s) | [M5s kernel](https://github.com/ReMeizu/android_kernel_meizu_m5s) |
+| MT6737M | [M5c](https://github.com/ReMeizu/android_device_meizu_m5c) | [Kernel](https://github.com/ReMeizu/android_kernel_meizu_m5c) · [Vendor](https://github.com/ReMeizu/android_vendor_meizu_m5c) |
+| MT6797 | [MX6](https://github.com/ReMeizu/android_device_meizu_m95) | [Kernel](https://github.com/ReMeizu/android_kernel_meizu_m95) · [Vendor](https://github.com/ReMeizu/android_vendor_meizu_m95) |
+| MSM8953 | [M6 Note](https://github.com/ReMeizu/meizu-m1721-pmaports) | postmarketOS |
 
-| Phone | Device tree | Kernel | Vendor files |
-| --- | --- | --- | --- |
-| M5c · MT6737M | [m5c](https://github.com/ReMeizu/android_device_meizu_m5c) | [4.9](https://github.com/ReMeizu/android_kernel_meizu_m5c) | [M5c](https://github.com/ReMeizu/android_vendor_meizu_m5c) |
-| MX6 · MT6797 | [m95](https://github.com/ReMeizu/android_device_meizu_m95) | [3.18](https://github.com/ReMeizu/android_kernel_meizu_m95) | [MX6](https://github.com/ReMeizu/android_vendor_meizu_m95) |
-| M3 Note · MT6755 | [m3note](https://github.com/ReMeizu/android_device_meizu_m3note) | [4.9](https://github.com/ReMeizu/android_kernel_meizu_mt6755) | [M3 Note](https://github.com/ReMeizu/android_vendor_meizu_m3note) |
+**Firmware** · [PRO 7 Standard (M1792L)](https://github.com/ReMeizu/remeizu-releases/releases/tag/pro7s-lineage-20.0-20261219) · [U20](https://github.com/ReMeizu/remeizu-releases/releases/tag/u20-lineage-16.0-20261005) · [All published builds](https://github.com/ReMeizu/remeizu-releases#choose-a-build)
 
-**M3 Note owners:** the shared LineageOS 20 package targets M681 only.
-L681 has a different board and needs a matching image.
+> **M3 Note** · The LineageOS 20 package targets **M681** only. The L681
+> revision needs its own boot image. M3s is a separate phone.
 
-The [common tree](https://github.com/ReMeizu/android_device_meizu_common)
-contains platform patches and the MediaTek IMS service. These builds still
-depend on proprietary libraries and firmware, distributed under their own terms.
+## Build from source
 
-## Other ports
+**LineageOS 20 · Android 13**
 
-- [LineageOS 22.2](https://github.com/ReMeizu/android_device_meizu_a15)
-  pairs ten experimental board profiles with prebuilt Linux 6.18 kernels.
-  The [HAL sources](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/hardware/remeizu)
-  live alongside the device configurations.
-- [Meizu M6 Note](https://github.com/ReMeizu/meizu-m1721-pmaports)
-  tracks postmarketOS on the Qualcomm MSM8953 platform.
-- Standalone Android trees are available for the
-  [M2 Note](https://github.com/ReMeizu/android_device_meizu_m2note),
-  [M5s](https://github.com/ReMeizu/android_device_meizu_m5s),
-  [M6](https://github.com/ReMeizu/android_device_meizu_m6),
-  [M6T](https://github.com/ReMeizu/android_device_meizu_m6t),
-  [M681](https://github.com/ReMeizu/android_device_meizu_m681) and
-  [L681](https://github.com/ReMeizu/android_device_meizu_l681).
-  Check the branch and required inputs before building.
+Pick [one local manifest](https://github.com/ReMeizu/android_local_manifests_meizu)
+for M5c, MX6 or M3 Note. They share [platform patches](https://github.com/ReMeizu/android_device_meizu_common).
+These builds still require proprietary vendor libraries and firmware.
 
-## Reporting a problem
+**LineageOS 22.2 · Android 15**
 
-Include the exact model and board revision, build or source revision,
-steps to reproduce, and a short log excerpt. Remove phone numbers,
-serial numbers, SIM identifiers, account details and keys before posting.
+[Ten board profiles](https://github.com/ReMeizu/android_device_meizu_a15)
+share three boot configurations and an experimental [HAL implementation](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/hardware/remeizu).
+The [family checker](https://github.com/ReMeizu/android_device_meizu_a15#check-a-family)
+matches each product to the device tree in its kernel image. Each board
+keeps its own build target and partition sizes.
+
+## Contribute
+
+When reporting a problem, include your model, board revision, build tag,
+steps to reproduce and the shortest relevant log excerpt. Remove serial
+numbers, SIM identifiers, account details and keys before posting.
 
 ReMeizu is an independent community project.
