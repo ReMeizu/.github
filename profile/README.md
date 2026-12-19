@@ -1,4 +1,4 @@
-![ReMeizu · Android and Linux for Meizu phones](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/remeizu.png)
+![ReMeizu — Android and Linux for Meizu phones. PRO 7, MX6 and M5c.](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/remeizu.png?v=cd741ad1)
 
 <p align="center">
   <a href="https://github.com/ReMeizu/remeizu-releases/releases"><strong>Downloads</strong></a> &nbsp;·&nbsp;
@@ -50,4 +50,4 @@ numbers, SIM identifiers, account details and keys before posting.
 
 ReMeizu is an independent community project.
 
-[Project avatar](https://github.com/ReMeizu/.github/blob/main/profile/assets/avatar.png) · [M3 Note product render via GSMArena](https://www.gsmarena.com/meizu_m3_note-pictures-8005.php)
+Product renders by Meizu · [PRO 7](https://openfile.meizu.com/group1/M00/01/B8/Cgbj0Fl4OWuAZ68jAAZbdb543-0423.png) · [MX6](https://m2.res.meizu.com/static/en/products/mx6/spec/images/mobile_silver_white_4d6d25f.png) · [M5c](https://m2.res.meizu.com/static/in/products/m5c/spec/images/mobile_blue_e65323f.png)
