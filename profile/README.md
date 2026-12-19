@@ -1,4 +1,4 @@
-![ReMeizu · Android and Linux for Meizu phones](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/remeizu.svg)
+![ReMeizu · Android and Linux for Meizu phones](https://raw.githubusercontent.com/ReMeizu/.github/main/profile/assets/remeizu.png)
 
 <p align="center">
   <a href="https://github.com/ReMeizu/remeizu-releases/releases"><strong>Downloads</strong></a> &nbsp;·&nbsp;
