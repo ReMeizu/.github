@@ -14,11 +14,11 @@ For installation packages, check the firmware links below.
 
 | SoC | Phones | Sources |
 | --- | --- | --- |
-| MT6750 | [M3s](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/m3s) · [M6](https://github.com/ReMeizu/android_device_meizu_m6) · [M6T](https://github.com/ReMeizu/android_device_meizu_m6t) · [U10](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/u10) | [M6 kernel](https://github.com/ReMeizu/android_kernel_meizu_m6) |
+| MT6750 | [M3s](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/m3s) · [M6](https://github.com/ReMeizu/android_device_meizu_m6) · [M6T](https://github.com/ReMeizu/android_device_meizu_m6t) · [U10](https://github.com/ReMeizu/android_device_meizu_a15/tree/lineage-22.2/u10) | [M6 kernel](https://github.com/ReMeizu/android_kernel_meizu_m6) · [U10 kernel](https://github.com/ReMeizu/android_kernel_meizu_u10_u20) |
 | MT6755 | M3 Note · [M681](https://github.com/ReMeizu/android_device_meizu_m681) · [L681](https://github.com/ReMeizu/android_device_meizu_l681) | [Shared tree](https://github.com/ReMeizu/android_device_meizu_m3note) · [Kernel](https://github.com/ReMeizu/android_kernel_meizu_mt6755) |
-| MT6753 | [M2 Note](https://github.com/ReMeizu/android_device_meizu_m2note) · [M5s](https://github.com/ReMeizu/android_device_meizu_m5s) | [M5s kernel](https://github.com/ReMeizu/android_kernel_meizu_m5s) |
+| MT6753 | [M2 Note](https://github.com/ReMeizu/android_device_meizu_m2note) · [M5s](https://github.com/ReMeizu/android_device_meizu_m5s) | [M5s kernel](https://github.com/ReMeizu/android_kernel_meizu_m5s) · [M2 Note kernel](https://github.com/ReMeizu/android_kernel_meizu_m2note) |
 | MT6737M | [M5c](https://github.com/ReMeizu/android_device_meizu_m5c) | [Kernel](https://github.com/ReMeizu/android_kernel_meizu_m5c) · [Vendor](https://github.com/ReMeizu/android_vendor_meizu_m5c) |
-| MT6757CD | PRO 7 Standard | Sources are not public yet |
+| MT6757CD | PRO 7 Standard | [Kernel](https://github.com/ReMeizu/android_kernel_meizu_mt6757) |
 | MT6797 | [MX6](https://github.com/ReMeizu/android_device_meizu_m95) | [Kernel](https://github.com/ReMeizu/android_kernel_meizu_m95) · [Vendor](https://github.com/ReMeizu/android_vendor_meizu_m95) |
 | MSM8953 | [M6 Note](https://github.com/ReMeizu/meizu-m1721-pmaports) | postmarketOS |
 
